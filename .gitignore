@@ -1,0 +1,17 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+
+# Data and models
+data/
+models/
+
+# System files
+.DS_Store
+
+# Streamlit cache
+.streamlit/
+
